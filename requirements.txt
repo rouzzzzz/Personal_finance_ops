@@ -1,0 +1,8 @@
+# Personal Finance Manager — Python desktop app
+# Зависимости
+
+# GUI
+tkinter
+
+# Требуется Python версии 3.7 или выше
+python_version >= "3.7"
